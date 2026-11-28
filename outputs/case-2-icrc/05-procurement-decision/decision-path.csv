@@ -1,8 +1,0 @@
-step,finding,result,basis,tone
-Track,Type: emergency; emergency severity: severe; modality: direct,Track 2 – Emergency procurement,proposed,info
-Stock check,Partial stock,Release available stock; procure the remainder,case,warn
-Global sourcing,no ready-to-ship global stock; customs restrictions on imports; global lead time 21d > required 7d,Global route not feasible → consider local/regional sourcing,case,warn
-Local EHI sourcing,Essential household items sourced locally,"Requires Geneva authorisation; LOG normally discourages local EHI buying (market effects, cost)",case,warn
-Supplier grade,Grade B,Conditionally eligible — corrective action plan required,case,warn
-Mandatory screening,Cleared,Proceed,proposed,good
-Quotations,2 of 3 required,Documented emergency exception (procedural only),proposed,warn

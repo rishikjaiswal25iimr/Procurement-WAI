@@ -1,9 +1,0 @@
-node_modules/
-dist/
-.DS_Store
-*.log
-.env
-.env.*
-coverage/
-# Generated outputs are kept, but scratch files are not
-outputs/**/*.tmp
