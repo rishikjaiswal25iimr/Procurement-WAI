@@ -1,0 +1,34 @@
+criterion,type,subject,weight_pct,detail
+Delivery,Pairwise rank reversal,Roberts vs S&G,12.499999999999908,"Roberts ahead above, S&G ahead below"
+Delivery,Qualification threshold,Williams,6.666666666666614,qualifies above 6.67%
+Delivery,Top qualified supplier change,S&G → Roberts,12.499999999999908,
+Quality,Pairwise rank reversal,Roberts vs S&G,12.499999999999908,"Roberts ahead above, S&G ahead below"
+Quality,Pairwise rank reversal,Williams vs S&G,100,"Williams ahead above, S&G ahead below"
+Quality,Qualification threshold,Builtright,100,qualifies above 100.00%
+Quality,Top qualified supplier change,S&G → Roberts,12.499999999999908,
+Terms,Pairwise rank reversal,Roberts vs S&G,18.181818181818223,"S&G ahead above, Roberts ahead below"
+Terms,Pairwise rank reversal,Roberts vs Williams,26.530612244897977,"Williams ahead above, Roberts ahead below"
+Terms,Pairwise rank reversal,Williams vs S&G,33.33333333333333,"Williams ahead above, S&G ahead below"
+Terms,Pairwise rank reversal,Roberts vs Builtright,100,"Builtright ahead above, Roberts ahead below"
+Terms,Qualification threshold,Roberts,33.333333333333364,qualifies below 33.33%
+Terms,Qualification threshold,S&G,43.75000000000002,qualifies below 43.75%
+Terms,Qualification threshold,Williams,100,qualifies below 100.00%
+Terms,Top qualified supplier change,Roberts → S&G,18.181818181818223,
+Terms,Top qualified supplier change,S&G → Williams,33.33333333333333,
+Support,Pairwise rank reversal,Roberts vs S&G,14.285714285714269,"S&G ahead above, Roberts ahead below"
+Support,Pairwise rank reversal,Williams vs Builtright,53.846153846153854,"Builtright ahead above, Williams ahead below"
+Support,Pairwise rank reversal,Roberts vs Builtright,100,"Builtright ahead above, Roberts ahead below"
+Support,Qualification threshold,Williams,28.000000000000057,qualifies below 28.00%
+Support,Qualification threshold,Roberts,100,qualifies below 100.00%
+Support,Qualification threshold,Builtright,100,qualifies above 100.00%
+Support,Top qualified supplier change,Roberts → S&G,14.285714285714269,
+Price,Pairwise rank reversal,Roberts vs S&G,0,"Roberts ahead above, S&G ahead below"
+Price,Pairwise rank reversal,Williams vs Builtright,58.97435897435898,"Builtright ahead above, Williams ahead below"
+Price,Pairwise rank reversal,S&G vs Builtright,65.21739130434783,"Builtright ahead above, S&G ahead below"
+Price,Pairwise rank reversal,Roberts vs Builtright,78.94736842105263,"Builtright ahead above, Roberts ahead below"
+Price,Pairwise rank reversal,Williams vs S&G,100,"Williams ahead above, S&G ahead below"
+Price,Qualification threshold,Williams,46.666666666666664,qualifies below 46.67%
+Price,Qualification threshold,S&G,63.63636363636363,qualifies below 63.64%
+Price,Qualification threshold,Builtright,66.66666666666666,qualifies above 66.67%
+Price,Qualification threshold,Roberts,100,qualifies below 100.00%
+Price,Top qualified supplier change,Roberts → Builtright,78.94736842105263,

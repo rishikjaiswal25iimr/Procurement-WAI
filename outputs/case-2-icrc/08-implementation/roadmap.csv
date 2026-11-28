@@ -1,0 +1,21 @@
+id,phase,activity,start,end,owner,progress,status,priority,depends_on,overdue
+t1,Design,"Establish governance (steering committee, RACI, policy owner)",2027-01-01,2027-02-01,Head of procurement (Geneva),0,Not started,High,,false
+t2,Design,"Define REPF standards, prohibitions & A/B/C thresholds",2027-01-01,2027-03-01,Ethics & compliance,0,Not started,High,,false
+t3,Design,Map existing local suppliers & spend by delegation,2027-01-01,2027-03-01,Regional procurement teams,0,Not started,High,,false
+t4,Design,Risk identification & initial risk register,2027-03-01,2027-04-01,Quality & compliance officer,0,Not started,Medium,t3,false
+t5,Design,"Develop screening tools, checklists & emergency fast-track",2027-02-01,2027-04-01,Regional procurement teams,0,Not started,High,t1,false
+t6,Design,"Approval, exception & escalation procedures",2027-03-01,2027-04-01,Head of procurement (Geneva),0,Not started,High,t2,false
+t7,Pilot,Supplier communication: code of conduct & onboarding pack,2027-04-01,2027-05-01,Regional procurement teams,0,Not started,Medium,t5,false
+t8,Pilot,Train local purchasers (pilot delegations),2027-04-01,2027-06-01,Training centre / LOG,0,Not started,High,t5,false
+t9,Pilot,Pilot assessments in 2–3 delegations,2027-04-01,2027-07-01,Delegation logistics coordinators,0,Not started,High,t5,false
+t10,Pilot,Test routine & emergency procedures (simulation),2027-05-01,2027-06-01,Emergency logistics coordinator,0,Not started,Medium,t6,false
+t11,Pilot,Corrective action plans for pilot suppliers,2027-05-01,2027-07-01,Supplier development lead,0,Not started,Medium,t7,false
+t12,Expansion,Roll out to additional delegations,2027-07-01,2027-10-01,Regional procurement teams,0,Not started,High,t9,false
+t13,Expansion,Risk-based audit programme (incl. remote & third-party),2027-07-01,2027-10-01,Quality & compliance officer,0,Not started,High,t9,false
+t14,Expansion,Centralised supplier information database,2027-07-01,2027-09-01,Information systems,0,Not started,Medium,t3,false
+t15,Expansion,KPI monitoring dashboard live,2027-09-01,2027-10-01,Head of procurement (Geneva),0,Not started,Medium,t14,false
+t16,Expansion,"Strengthen cash transfer controls (merchant screening, price monitoring)",2027-07-01,2027-10-01,EcoSec unit,0,Not started,High,t6,false
+t17,Expansion,Supplier development & shared audits with peer agencies,2027-08-01,2027-10-01,Supplier development lead,0,Not started,Medium,t11,false
+t18,Review,Implementation evaluation & compliance review,2027-10-01,2027-12-01,Internal audit,0,Not started,High,t12,false
+t19,Review,Close outstanding corrective actions,2027-10-01,2028-01-01,Supplier development lead,0,Not started,Medium,t11,false
+t20,Review,Policy review & refine screening/risk models,2027-12-01,2028-01-01,Ethics & compliance,0,Not started,High,t18,false

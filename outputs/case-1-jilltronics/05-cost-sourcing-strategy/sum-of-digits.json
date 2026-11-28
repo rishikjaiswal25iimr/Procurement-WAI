@@ -1,0 +1,26 @@
+{
+  "rule": "Allocation(r) = (N − r + 1) / [N(N+1)/2]",
+  "ties": [],
+  "N": 3,
+  "shares": {
+    "roberts": 0.5,
+    "williams": 0.16666666666666666,
+    "sg": 0.3333333333333333,
+    "builtright": 0
+  },
+  "metrics": {
+    "total": 1,
+    "avgCost": 10.666666666666666,
+    "score": 75.91666666666666,
+    "hhi": 0.3888888888888889,
+    "maxShare": 0.5,
+    "active": 3,
+    "shares": {
+      "roberts": 0.5,
+      "williams": 0.16666666666666666,
+      "sg": 0.3333333333333333,
+      "builtright": 0
+    },
+    "includesUnqualified": false
+  }
+}

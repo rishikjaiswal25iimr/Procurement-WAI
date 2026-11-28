@@ -1,0 +1,18 @@
+case,assumption,type
+Case 1,"Strategic weighting scenarios (cost leadership, quality first, delivery first, service)",Proposed assumption
+Case 1,"Demand, growth, buffer and supplier capacities",Hypothetical
+Case 1,"Annual volume, transport, quality-failure, inventory, disruption, management and onboarding costs",Hypothetical
+Case 1,Tie rule for sum-of-digits (tied suppliers share digits equally),Proposed rule
+Case 1,Proportional weight redistribution in sensitivity analysis,Analytical convention
+Case 1,Dirichlet concentration κ and rating noise in Monte Carlo,Proposed assumption
+Case 1,"Optimisation: max concentration, min active share, minimum portfolio score",Proposed assumption
+Case 2,"REPF framework, prohibitions and override logic",Proposed policy
+Case 2,Compliance dimension weights (20/20/15/15/15/15) and A/B/C thresholds (80/60),Proposed assumption
+Case 2,Risk thresholds (1–4/5–9/10–16/17–25) and ethical-severity override,Proposed assumption
+Case 2,"All risk register ratings, owners and dates",Hypothetical
+Case 2,Illustrative supplier profiles Alpha–Delta,Illustrative
+Case 2,"Inflation triggers 10%/25%, emergency approval 48h, post-purchase audit 90 days",Proposed assumption
+Case 2,"Route comparison scores, costs and lead times",Hypothetical
+Case 2,KPI definitions and targets; synthetic monitoring data,Proposed / Illustrative
+Case 2,"Exhibit 3 boundary convention at CHF 2,000 / 7,500 / 40,000",Interpretation of case data
+Case 2,"12-month roadmap, RACI, corrective actions",Proposed / Illustrative

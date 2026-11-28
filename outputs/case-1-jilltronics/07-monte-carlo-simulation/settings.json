@@ -1,0 +1,12 @@
+{
+  "n": 5000,
+  "seed": 2026,
+  "kappa": 60,
+  "ratingSd": 0,
+  "method": "Weights ~ Dirichlet(κ·w0); ratings ~ clamp(r + N(0,sd), 0, 100)",
+  "noQualifiedFreq": 0,
+  "winner": "Roberts",
+  "winnerFreq": 0.8296,
+  "stability": "High",
+  "capacity": null
+}

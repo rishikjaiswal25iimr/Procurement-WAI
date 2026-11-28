@@ -1,0 +1,5 @@
+supplier,illustrative,screening,score,score_lower,score_upper,evidence_completeness,grade,residual_risk,decision,reasons
+Supplier Alpha (illustrative),yes,Cleared — proceed to weighted compliance assessment,93,93,93,1,A,low,Approved for commercial & operational evaluation (Grade A),
+Supplier Beta (illustrative),yes,Cleared — proceed to weighted compliance assessment,76,76,76,1,B,moderate,Conditional approval with corrective action plan (Grade B),
+Supplier Gamma (illustrative),yes,Rejected / suspended — prohibited violation confirmed,100,100,100,1,A,high,Rejected — mandatory prohibition overrides all scores,Rejected / suspended — prohibited violation confirmed
+Supplier Delta (illustrative),yes,Due diligence pending — mandatory evidence missing,,49,84,0.6666666666666666,pending,moderate,Due diligence pending — evidence incomplete,Due diligence pending — mandatory evidence missing | Evidence completeness 67% — score range 49.0–84.0

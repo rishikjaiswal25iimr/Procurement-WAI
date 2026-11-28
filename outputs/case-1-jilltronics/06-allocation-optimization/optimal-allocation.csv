@@ -1,0 +1,5 @@
+supplier,share,units,capacity,utilisation,sum_of_digits_share
+Roberts,0.6,79200,90000,0.88,0.5
+Williams,0.05,6600,40000,0.165,0.16666666666666666
+S&G,0.35,46200,50000,0.924,0.3333333333333333
+Builtright,0,0,60000,0,0

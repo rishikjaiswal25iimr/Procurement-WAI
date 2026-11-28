@@ -1,0 +1,5 @@
+id,supplier,issue,severity,action,owner,due,progress,evidence,verification_status,escalation
+CA1,Supplier Beta (illustrative),Excessive overtime (labour practices rated 3),Major,Introduce working-hours controls; voluntary overtime policy,Supplier development lead,2027-01-31,40,,In progress,None
+CA2,Supplier Beta (illustrative),No environmental management system,Minor,Environmental improvement plan; wastewater permit,Supplier development lead,2027-03-31,100,,Awaiting closure evidence,None
+CA3,Supplier Delta (illustrative),Missing labour & environment evidence,Major,Third-party verification visit,Quality & compliance officer,2026-11-15,20,,Overdue,Escalate to regional procurement manager
+CA4,Supplier Alpha (illustrative),Fire exit signage,Minor,Install signage; staff drill,Supplier development lead,2026-10-31,100,Photos + drill log reviewed (hypothetical),Verified closed,None

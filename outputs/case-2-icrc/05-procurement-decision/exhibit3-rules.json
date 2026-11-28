@@ -1,0 +1,20 @@
+{
+  "delegationGenevaAbove": 40000,
+  "regionalCentreGenevaAbove": 100000,
+  "localNoQuoteBelow": 2000,
+  "localQuoteRecommendedUpTo": 7500,
+  "localThreeQuotesUpTo": 40000,
+  "tenderMinSuppliers": 3,
+  "criteria": [
+    "Total amount to be spent",
+    "Customs constraints",
+    "Market situation and local analysis",
+    "Lead time and product quality",
+    "Logistics infrastructure (warehouse, fleet)",
+    "Tendering: minimum of three suppliers"
+  ],
+  "localEhiNeedsGeneva": true,
+  "source": "Exhibit 3; p. 5 (Geneva had to authorise local EHI sourcing in emergencies)",
+  "boundaryConvention": "< 2,000 none; 2,000 ≤ x < 7,500 recommended; 7,500 ≤ x ≤ 40,000 three quotes; > 40,000 tender (min. three suppliers). Geneva approval strictly above 40,000 (delegation) / 100,000 (regional centre).",
+  "status": "Historical case rules, not verified current ICRC procedure"
+}
