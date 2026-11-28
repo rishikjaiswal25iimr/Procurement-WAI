@@ -1,0 +1,25 @@
+supplier,dimension,weight,rating,contribution
+Supplier Alpha (illustrative),Human rights,20,5,20
+Supplier Alpha (illustrative),Labour practices,20,4,16
+Supplier Alpha (illustrative),Corruption & bribery,15,5,15
+Supplier Alpha (illustrative),Environmental impact,15,4,12
+Supplier Alpha (illustrative),Neutrality & conflicts of interest,15,5,15
+Supplier Alpha (illustrative),Supplier compliance & traceability,15,5,15
+Supplier Beta (illustrative),Human rights,20,4,16
+Supplier Beta (illustrative),Labour practices,20,3,12
+Supplier Beta (illustrative),Corruption & bribery,15,4,12
+Supplier Beta (illustrative),Environmental impact,15,3,9
+Supplier Beta (illustrative),Neutrality & conflicts of interest,15,5,15
+Supplier Beta (illustrative),Supplier compliance & traceability,15,4,12
+Supplier Gamma (illustrative),Human rights,20,5,20
+Supplier Gamma (illustrative),Labour practices,20,5,20
+Supplier Gamma (illustrative),Corruption & bribery,15,5,15
+Supplier Gamma (illustrative),Environmental impact,15,5,15
+Supplier Gamma (illustrative),Neutrality & conflicts of interest,15,5,15
+Supplier Gamma (illustrative),Supplier compliance & traceability,15,5,15
+Supplier Delta (illustrative),Human rights,20,4,16
+Supplier Delta (illustrative),Labour practices,20,missing,
+Supplier Delta (illustrative),Corruption & bribery,15,4,12
+Supplier Delta (illustrative),Environmental impact,15,missing,
+Supplier Delta (illustrative),Neutrality & conflicts of interest,15,4,12
+Supplier Delta (illustrative),Supplier compliance & traceability,15,3,9

@@ -1,0 +1,105 @@
+{
+  "configuration": "Active (user-modified) inputs",
+  "weights": {
+    "delivery": 0.3,
+    "quality": 0.3,
+    "terms": 0.1,
+    "support": 0.1,
+    "price": 0.2
+  },
+  "scores": {
+    "Roberts": 77,
+    "Williams": 72.5,
+    "S&G": 76,
+    "Builtright": 63
+  },
+  "qualified": [
+    "Roberts",
+    "S&G",
+    "Williams"
+  ],
+  "sumOfDigits": {
+    "roberts": 0.5,
+    "williams": 0.16666666666666666,
+    "sg": 0.3333333333333333,
+    "builtright": 0
+  },
+  "portfolio": {
+    "total": 1,
+    "avgCost": 10.666666666666666,
+    "score": 75.91666666666666,
+    "hhi": 0.3888888888888889,
+    "maxShare": 0.5,
+    "active": 3,
+    "shares": {
+      "roberts": 0.5,
+      "williams": 0.16666666666666666,
+      "sg": 0.3333333333333333,
+      "builtright": 0
+    },
+    "includesUnqualified": false
+  },
+  "capacity": {
+    "forecast": 120000,
+    "required": 132000,
+    "preferred": "Roberts",
+    "preferredCapacity": 90000,
+    "preferredCanSupplyAlone": false,
+    "shortfall": 42000,
+    "additionalNeeded": 42000,
+    "fill": [
+      {
+        "id": "roberts",
+        "name": "Roberts",
+        "capacity": 90000,
+        "allocated": 90000,
+        "utilisation": 1,
+        "share": 0.6818181818181818
+      },
+      {
+        "id": "sg",
+        "name": "S&G",
+        "capacity": 50000,
+        "allocated": 42000,
+        "utilisation": 0.84,
+        "share": 0.3181818181818182
+      },
+      {
+        "id": "williams",
+        "name": "Williams",
+        "capacity": 40000,
+        "allocated": 0,
+        "utilisation": 0,
+        "share": 0
+      }
+    ],
+    "unmet": 0,
+    "qualifiedCapacity": 180000,
+    "allCapacity": 240000,
+    "multiSourcingNecessary": true,
+    "suppliersNeeded": 2,
+    "feasibleWithQualified": true,
+    "feasibleIncludingUnqualified": true
+  },
+  "optimization": {
+    "status": "optimal",
+    "shares": {
+      "roberts": 0.6,
+      "williams": 0.05,
+      "sg": 0.35,
+      "builtright": 0
+    },
+    "avgCost": 10.45,
+    "score": 76.425
+  },
+  "monteCarlo": {
+    "winner": "Roberts",
+    "freq": 0.8296,
+    "stability": "High"
+  },
+  "recommendation": {
+    "primary": "Roberts",
+    "secondary": "S&G",
+    "strategy": "Capacity-constrained multi-sourcing (optimised allocation within verified capacity)"
+  }
+}

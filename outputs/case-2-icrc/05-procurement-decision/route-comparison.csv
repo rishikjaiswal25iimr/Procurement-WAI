@@ -1,0 +1,5 @@
+route,weighted_score,landed_unit_cost,lead_days,ethical_gate,cost,lead,qa,trace,market,avail,ethics,resp
+Regional hub stock,4.300000000000001,3.31,7,Passes,4,4,5,5,5,2,5,4
+Global frame agreement,3.9000000000000004,3.76,21,Passes,4,2,5,5,5,3,5,2
+Local Grade A/B supplier,3.75,3.3000000000000003,3,Passes,3,5,3,3,3,4,4,5
+Local trader (unassessed),3,2.7,2,Fails ethical gate,4,5,2,1,2,4,1,5

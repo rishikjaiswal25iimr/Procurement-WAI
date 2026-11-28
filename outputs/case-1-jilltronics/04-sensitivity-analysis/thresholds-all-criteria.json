@@ -1,0 +1,487 @@
+{
+  "delivery": {
+    "criterion": "Delivery",
+    "originalWeight": 0.3,
+    "pairwise": [
+      {
+        "a": "Roberts",
+        "b": "S&G",
+        "aId": "roberts",
+        "bId": "sg",
+        "weight": 0.12499999999999907,
+        "score": 73.75,
+        "aboveLeader": "Roberts",
+        "belowLeader": "S&G",
+        "identical": false
+      }
+    ],
+    "thresholdCrossings": [
+      {
+        "id": "williams",
+        "name": "Williams",
+        "weight": 0.06666666666666614,
+        "qualifiesAbove": true,
+        "direction": "qualifies above 6.67%"
+      }
+    ],
+    "leaderIntervals": [
+      {
+        "from": 0,
+        "to": 0.12499999999999907,
+        "label": "S&G",
+        "ids": [
+          "sg"
+        ]
+      },
+      {
+        "from": 0.12499999999999907,
+        "to": 1,
+        "label": "Roberts",
+        "ids": [
+          "roberts"
+        ]
+      }
+    ],
+    "qualifiedLeaderIntervals": [
+      {
+        "from": 0,
+        "to": 0.12499999999999907,
+        "label": "S&G",
+        "ids": [
+          "sg"
+        ]
+      },
+      {
+        "from": 0.12499999999999907,
+        "to": 1,
+        "label": "Roberts",
+        "ids": [
+          "roberts"
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "criterion": "Quality",
+    "originalWeight": 0.3,
+    "pairwise": [
+      {
+        "a": "Roberts",
+        "b": "S&G",
+        "aId": "roberts",
+        "bId": "sg",
+        "weight": 0.12499999999999907,
+        "score": 76.25,
+        "aboveLeader": "Roberts",
+        "belowLeader": "S&G",
+        "identical": false
+      },
+      {
+        "a": "Williams",
+        "b": "S&G",
+        "aId": "williams",
+        "bId": "sg",
+        "weight": 1,
+        "score": 75,
+        "aboveLeader": "Williams",
+        "belowLeader": "S&G",
+        "identical": false
+      }
+    ],
+    "thresholdCrossings": [
+      {
+        "id": "builtright",
+        "name": "Builtright",
+        "weight": 1,
+        "qualifiesAbove": true,
+        "direction": "qualifies above 100.00%"
+      }
+    ],
+    "leaderIntervals": [
+      {
+        "from": 0,
+        "to": 0.12499999999999907,
+        "label": "S&G",
+        "ids": [
+          "sg"
+        ]
+      },
+      {
+        "from": 0.12499999999999907,
+        "to": 1,
+        "label": "Roberts",
+        "ids": [
+          "roberts"
+        ]
+      }
+    ],
+    "qualifiedLeaderIntervals": [
+      {
+        "from": 0,
+        "to": 0.12499999999999907,
+        "label": "S&G",
+        "ids": [
+          "sg"
+        ]
+      },
+      {
+        "from": 0.12499999999999907,
+        "to": 1,
+        "label": "Roberts",
+        "ids": [
+          "roberts"
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "criterion": "Terms",
+    "originalWeight": 0.1,
+    "pairwise": [
+      {
+        "a": "Roberts",
+        "b": "S&G",
+        "aId": "roberts",
+        "bId": "sg",
+        "weight": 0.18181818181818224,
+        "score": 74.54545454545455,
+        "aboveLeader": "S&G",
+        "belowLeader": "Roberts",
+        "identical": false
+      },
+      {
+        "a": "Roberts",
+        "b": "Williams",
+        "aId": "roberts",
+        "bId": "williams",
+        "weight": 0.2653061224489798,
+        "score": 72.04081632653062,
+        "aboveLeader": "Williams",
+        "belowLeader": "Roberts",
+        "identical": false
+      },
+      {
+        "a": "Williams",
+        "b": "S&G",
+        "aId": "williams",
+        "bId": "sg",
+        "weight": 0.3333333333333333,
+        "score": 71.85185185185186,
+        "aboveLeader": "Williams",
+        "belowLeader": "S&G",
+        "identical": false
+      },
+      {
+        "a": "Roberts",
+        "b": "Builtright",
+        "aId": "roberts",
+        "bId": "builtright",
+        "weight": 1,
+        "score": 50,
+        "aboveLeader": "Builtright",
+        "belowLeader": "Roberts",
+        "identical": false
+      }
+    ],
+    "thresholdCrossings": [
+      {
+        "id": "roberts",
+        "name": "Roberts",
+        "weight": 0.33333333333333365,
+        "qualifiesAbove": false,
+        "direction": "qualifies below 33.33%"
+      },
+      {
+        "id": "sg",
+        "name": "S&G",
+        "weight": 0.4375000000000002,
+        "qualifiesAbove": false,
+        "direction": "qualifies below 43.75%"
+      },
+      {
+        "id": "williams",
+        "name": "Williams",
+        "weight": 1,
+        "qualifiesAbove": false,
+        "direction": "qualifies below 100.00%"
+      }
+    ],
+    "leaderIntervals": [
+      {
+        "from": 0,
+        "to": 0.18181818181818224,
+        "label": "Roberts",
+        "ids": [
+          "roberts"
+        ]
+      },
+      {
+        "from": 0.18181818181818224,
+        "to": 0.3333333333333333,
+        "label": "S&G",
+        "ids": [
+          "sg"
+        ]
+      },
+      {
+        "from": 0.3333333333333333,
+        "to": 1,
+        "label": "Williams",
+        "ids": [
+          "williams"
+        ]
+      }
+    ],
+    "qualifiedLeaderIntervals": [
+      {
+        "from": 0,
+        "to": 0.18181818181818224,
+        "label": "Roberts",
+        "ids": [
+          "roberts"
+        ]
+      },
+      {
+        "from": 0.18181818181818224,
+        "to": 0.3333333333333333,
+        "label": "S&G",
+        "ids": [
+          "sg"
+        ]
+      },
+      {
+        "from": 0.3333333333333333,
+        "to": 1,
+        "label": "Williams",
+        "ids": [
+          "williams"
+        ]
+      }
+    ]
+  },
+  "support": {
+    "criterion": "Support",
+    "originalWeight": 0.1,
+    "pairwise": [
+      {
+        "a": "Roberts",
+        "b": "S&G",
+        "aId": "roberts",
+        "bId": "sg",
+        "weight": 0.14285714285714268,
+        "score": 76.66666666666667,
+        "aboveLeader": "S&G",
+        "belowLeader": "Roberts",
+        "identical": false
+      },
+      {
+        "a": "Williams",
+        "b": "Builtright",
+        "aId": "williams",
+        "bId": "builtright",
+        "weight": 0.5384615384615385,
+        "score": 66.41025641025641,
+        "aboveLeader": "Builtright",
+        "belowLeader": "Williams",
+        "identical": false
+      },
+      {
+        "a": "Roberts",
+        "b": "Builtright",
+        "aId": "roberts",
+        "bId": "builtright",
+        "weight": 1,
+        "score": 70,
+        "aboveLeader": "Builtright",
+        "belowLeader": "Roberts",
+        "identical": false
+      }
+    ],
+    "thresholdCrossings": [
+      {
+        "id": "williams",
+        "name": "Williams",
+        "weight": 0.2800000000000006,
+        "qualifiesAbove": false,
+        "direction": "qualifies below 28.00%"
+      },
+      {
+        "id": "roberts",
+        "name": "Roberts",
+        "weight": 1,
+        "qualifiesAbove": false,
+        "direction": "qualifies below 100.00%"
+      },
+      {
+        "id": "builtright",
+        "name": "Builtright",
+        "weight": 1,
+        "qualifiesAbove": true,
+        "direction": "qualifies above 100.00%"
+      }
+    ],
+    "leaderIntervals": [
+      {
+        "from": 0,
+        "to": 0.14285714285714268,
+        "label": "Roberts",
+        "ids": [
+          "roberts"
+        ]
+      },
+      {
+        "from": 0.14285714285714268,
+        "to": 1,
+        "label": "S&G",
+        "ids": [
+          "sg"
+        ]
+      }
+    ],
+    "qualifiedLeaderIntervals": [
+      {
+        "from": 0,
+        "to": 0.14285714285714268,
+        "label": "Roberts",
+        "ids": [
+          "roberts"
+        ]
+      },
+      {
+        "from": 0.14285714285714268,
+        "to": 1,
+        "label": "S&G",
+        "ids": [
+          "sg"
+        ]
+      }
+    ]
+  },
+  "price": {
+    "criterion": "Price",
+    "originalWeight": 0.2,
+    "pairwise": [
+      {
+        "a": "Roberts",
+        "b": "S&G",
+        "aId": "roberts",
+        "bId": "sg",
+        "weight": 0,
+        "score": 78.75,
+        "aboveLeader": "Roberts",
+        "belowLeader": "S&G",
+        "identical": false
+      },
+      {
+        "a": "Williams",
+        "b": "Builtright",
+        "aId": "williams",
+        "bId": "builtright",
+        "weight": 0.5897435897435898,
+        "score": 68.84615384615384,
+        "aboveLeader": "Builtright",
+        "belowLeader": "Williams",
+        "identical": false
+      },
+      {
+        "a": "S&G",
+        "b": "Builtright",
+        "aId": "sg",
+        "bId": "builtright",
+        "weight": 0.6521739130434783,
+        "score": 69.78260869565217,
+        "aboveLeader": "Builtright",
+        "belowLeader": "S&G",
+        "identical": false
+      },
+      {
+        "a": "Roberts",
+        "b": "Builtright",
+        "aId": "roberts",
+        "bId": "builtright",
+        "weight": 0.7894736842105263,
+        "score": 71.84210526315789,
+        "aboveLeader": "Builtright",
+        "belowLeader": "Roberts",
+        "identical": false
+      },
+      {
+        "a": "Williams",
+        "b": "S&G",
+        "aId": "williams",
+        "bId": "sg",
+        "weight": 1,
+        "score": 65,
+        "aboveLeader": "Williams",
+        "belowLeader": "S&G",
+        "identical": false
+      }
+    ],
+    "thresholdCrossings": [
+      {
+        "id": "williams",
+        "name": "Williams",
+        "weight": 0.4666666666666667,
+        "qualifiesAbove": false,
+        "direction": "qualifies below 46.67%"
+      },
+      {
+        "id": "sg",
+        "name": "S&G",
+        "weight": 0.6363636363636364,
+        "qualifiesAbove": false,
+        "direction": "qualifies below 63.64%"
+      },
+      {
+        "id": "builtright",
+        "name": "Builtright",
+        "weight": 0.6666666666666666,
+        "qualifiesAbove": true,
+        "direction": "qualifies above 66.67%"
+      },
+      {
+        "id": "roberts",
+        "name": "Roberts",
+        "weight": 1,
+        "qualifiesAbove": false,
+        "direction": "qualifies below 100.00%"
+      }
+    ],
+    "leaderIntervals": [
+      {
+        "from": 0,
+        "to": 0.7894736842105263,
+        "label": "Roberts",
+        "ids": [
+          "roberts"
+        ]
+      },
+      {
+        "from": 0.7894736842105263,
+        "to": 1,
+        "label": "Builtright",
+        "ids": [
+          "builtright"
+        ]
+      }
+    ],
+    "qualifiedLeaderIntervals": [
+      {
+        "from": 0,
+        "to": 0.7894736842105263,
+        "label": "Roberts",
+        "ids": [
+          "roberts"
+        ]
+      },
+      {
+        "from": 0.7894736842105263,
+        "to": 1,
+        "label": "Builtright",
+        "ids": [
+          "builtright"
+        ]
+      }
+    ]
+  }
+}

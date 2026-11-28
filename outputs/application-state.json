@@ -1,0 +1,1291 @@
+{
+  "schemaVersion": 1,
+  "app": "ProcureIQ",
+  "version": "1.0.0",
+  "case1": {
+    "configuration": "active",
+    "criteria": [
+      {
+        "id": "delivery",
+        "name": "Delivery",
+        "isCase": true,
+        "weight": 30,
+        "relImportance": 3,
+        "scale": {
+          "type": "rating"
+        }
+      },
+      {
+        "id": "quality",
+        "name": "Quality",
+        "isCase": true,
+        "weight": 30,
+        "relImportance": 3,
+        "scale": {
+          "type": "rating"
+        }
+      },
+      {
+        "id": "terms",
+        "name": "Terms",
+        "isCase": true,
+        "weight": 10,
+        "relImportance": 1,
+        "scale": {
+          "type": "rating"
+        }
+      },
+      {
+        "id": "support",
+        "name": "Support",
+        "isCase": true,
+        "weight": 10,
+        "relImportance": 1,
+        "scale": {
+          "type": "rating"
+        }
+      },
+      {
+        "id": "price",
+        "name": "Price",
+        "isCase": true,
+        "weight": 20,
+        "relImportance": 2,
+        "scale": {
+          "type": "rating"
+        }
+      }
+    ],
+    "suppliers": [
+      {
+        "id": "roberts",
+        "name": "Roberts",
+        "isCase": true,
+        "incumbent": true,
+        "ratings": {
+          "delivery": 90,
+          "quality": 80,
+          "terms": 50,
+          "support": 70,
+          "price": 70
+        },
+        "unitCost": 10
+      },
+      {
+        "id": "williams",
+        "name": "Williams",
+        "isCase": true,
+        "incumbent": false,
+        "ratings": {
+          "delivery": 80,
+          "quality": 75,
+          "terms": 70,
+          "support": 60,
+          "price": 65
+        },
+        "unitCost": 12
+      },
+      {
+        "id": "sg",
+        "name": "S&G",
+        "isCase": true,
+        "incumbent": false,
+        "ratings": {
+          "delivery": 85,
+          "quality": 75,
+          "terms": 60,
+          "support": 90,
+          "price": 65
+        },
+        "unitCost": 11
+      },
+      {
+        "id": "builtright",
+        "name": "Builtright",
+        "isCase": true,
+        "incumbent": false,
+        "ratings": {
+          "delivery": 50,
+          "quality": 70,
+          "terms": 50,
+          "support": 70,
+          "price": 75
+        },
+        "unitCost": 9
+      }
+    ],
+    "threshold": 70,
+    "useCostScoreModel": false,
+    "locks": {},
+    "savedScenarios": [],
+    "sensitivity": {
+      "criterion": "delivery",
+      "currentWeight": null,
+      "twoWayA": "delivery",
+      "twoWayB": "quality",
+      "twoWayStep": 2
+    },
+    "capacity": {
+      "baseDemand": 100000,
+      "growth": 20,
+      "buffer": 10,
+      "caps": {
+        "roberts": 90000,
+        "williams": 40000,
+        "sg": 50000,
+        "builtright": 60000
+      },
+      "note": "All capacity and demand values are HYPOTHETICAL — the case gives no figures."
+    },
+    "cost": {
+      "mode": "purchase",
+      "volume": 100000,
+      "perUnit": {
+        "roberts": {
+          "transport": 0.25,
+          "quality": 0.3,
+          "inventory": 0.15
+        },
+        "williams": {
+          "transport": 0.25,
+          "quality": 0.3,
+          "inventory": 0.15
+        },
+        "sg": {
+          "transport": 0.25,
+          "quality": 0.3,
+          "inventory": 0.15
+        },
+        "builtright": {
+          "transport": 0.25,
+          "quality": 0.3,
+          "inventory": 0.15
+        }
+      },
+      "disruption": {
+        "prob": {
+          "roberts": 0.15,
+          "williams": 0.15,
+          "sg": 0.15,
+          "builtright": 0.15
+        },
+        "lossPerUnit": 6,
+        "absorb": 0.6
+      },
+      "mgmtCostPerSupplier": 15000,
+      "onboardingPerNewSupplier": 10000,
+      "amortYears": 3,
+      "userAllocation": {
+        "roberts": 50,
+        "williams": 10,
+        "sg": 40,
+        "builtright": 0
+      }
+    },
+    "optimization": {
+      "objective": "minCost",
+      "qualifiedOnly": true,
+      "useCapacity": true,
+      "maxShareOn": true,
+      "maxShare": 60,
+      "minPerf": 74,
+      "minDelivery": 0,
+      "minQuality": 0,
+      "minActive": 1,
+      "minActiveShare": 5,
+      "moq": {},
+      "frontierSteps": 16
+    },
+    "monteCarlo": {
+      "n": 5000,
+      "seed": 2026,
+      "kappa": 60,
+      "ratingSd": 0,
+      "capacityEnabled": false,
+      "robertsCapMin": 60,
+      "robertsCapMax": 110
+    },
+    "tab": "overview"
+  },
+  "case2": {
+    "blanket": {
+      "oldPrice": 4.65,
+      "newPrice": 2.86,
+      "volume": 500000
+    },
+    "dimensionWeights": {
+      "hr": 20,
+      "labour": 20,
+      "corruption": 15,
+      "env": 15,
+      "neutrality": 15,
+      "traceability": 15
+    },
+    "thresholds": {
+      "A": 80,
+      "B": 60
+    },
+    "suppliers": [
+      {
+        "id": "sup-alpha",
+        "name": "Supplier Alpha (illustrative)",
+        "location": "Regional hub country",
+        "type": "Manufacturer",
+        "illustrative": true,
+        "archetype": "Strong ethical supplier",
+        "unitPrice": 3.05,
+        "ratings": {
+          "hr": 5,
+          "labour": 4,
+          "corruption": 5,
+          "env": 4,
+          "neutrality": 5,
+          "traceability": 5
+        },
+        "evidence": {
+          "hr": "Third-party social audit (hypothetical)",
+          "labour": "Payroll sample reviewed",
+          "env": "ISO 14001 certificate",
+          "traceability": "ISO 9001; lab-tested samples"
+        },
+        "screening": {
+          "forced": {
+            "status": "verified",
+            "note": ""
+          },
+          "child": {
+            "status": "verified",
+            "note": ""
+          },
+          "humanrights": {
+            "status": "verified",
+            "note": ""
+          },
+          "conflict": {
+            "status": "verified",
+            "note": ""
+          },
+          "weapons": {
+            "status": "verified",
+            "note": ""
+          },
+          "bribery": {
+            "status": "verified",
+            "note": ""
+          },
+          "fraud": {
+            "status": "verified",
+            "note": ""
+          },
+          "safety": {
+            "status": "verified",
+            "note": ""
+          },
+          "coi": {
+            "status": "verified",
+            "note": ""
+          },
+          "legal": {
+            "status": "verified",
+            "note": ""
+          }
+        },
+        "residualRisk": "low",
+        "notes": "Hypothetical profile illustrating Grade A.",
+        "correctiveDeadline": ""
+      },
+      {
+        "id": "sup-beta",
+        "name": "Supplier Beta (illustrative)",
+        "location": "Country of operation",
+        "type": "Manufacturer",
+        "illustrative": true,
+        "archetype": "Requires corrective action",
+        "unitPrice": 2.95,
+        "ratings": {
+          "hr": 4,
+          "labour": 3,
+          "corruption": 4,
+          "env": 3,
+          "neutrality": 5,
+          "traceability": 4
+        },
+        "evidence": {
+          "labour": "Excess overtime found in remote review",
+          "env": "No EMS; wastewater permit pending"
+        },
+        "screening": {
+          "forced": {
+            "status": "verified",
+            "note": ""
+          },
+          "child": {
+            "status": "verified",
+            "note": ""
+          },
+          "humanrights": {
+            "status": "verified",
+            "note": ""
+          },
+          "conflict": {
+            "status": "verified",
+            "note": ""
+          },
+          "weapons": {
+            "status": "verified",
+            "note": ""
+          },
+          "bribery": {
+            "status": "verified",
+            "note": ""
+          },
+          "fraud": {
+            "status": "verified",
+            "note": ""
+          },
+          "safety": {
+            "status": "verified",
+            "note": ""
+          },
+          "coi": {
+            "status": "verified",
+            "note": ""
+          },
+          "legal": {
+            "status": "verified",
+            "note": ""
+          }
+        },
+        "residualRisk": "moderate",
+        "notes": "Hypothetical — ratings 4,3,4,3,5,4 give 76 (Grade B).",
+        "correctiveDeadline": "2027-03-31"
+      },
+      {
+        "id": "sup-gamma",
+        "name": "Supplier Gamma (illustrative)",
+        "location": "Conflict-affected area",
+        "type": "Trader",
+        "illustrative": true,
+        "archetype": "Low cost, confirmed prohibited violation",
+        "unitPrice": 2.4,
+        "ratings": {
+          "hr": 5,
+          "labour": 5,
+          "corruption": 5,
+          "env": 5,
+          "neutrality": 5,
+          "traceability": 5
+        },
+        "evidence": {},
+        "screening": {
+          "forced": {
+            "status": "verified",
+            "note": ""
+          },
+          "child": {
+            "status": "verified",
+            "note": ""
+          },
+          "humanrights": {
+            "status": "verified",
+            "note": ""
+          },
+          "conflict": {
+            "status": "confirmed",
+            "note": "Owner supplies a party to the conflict (hypothetical)"
+          },
+          "weapons": {
+            "status": "verified",
+            "note": ""
+          },
+          "bribery": {
+            "status": "verified",
+            "note": ""
+          },
+          "fraud": {
+            "status": "verified",
+            "note": ""
+          },
+          "safety": {
+            "status": "verified",
+            "note": ""
+          },
+          "coi": {
+            "status": "verified",
+            "note": ""
+          },
+          "legal": {
+            "status": "verified",
+            "note": ""
+          }
+        },
+        "residualRisk": "high",
+        "notes": "Hypothetical — even perfect ratings cannot compensate a confirmed neutrality violation.",
+        "correctiveDeadline": ""
+      },
+      {
+        "id": "sup-delta",
+        "name": "Supplier Delta (illustrative)",
+        "location": "Remote province",
+        "type": "Local workshop",
+        "illustrative": true,
+        "archetype": "Incomplete evidence",
+        "unitPrice": 2.7,
+        "ratings": {
+          "hr": 4,
+          "labour": null,
+          "corruption": 4,
+          "env": null,
+          "neutrality": 4,
+          "traceability": 3
+        },
+        "evidence": {
+          "traceability": "Origin documents partial"
+        },
+        "screening": {
+          "forced": {
+            "status": "unavailable",
+            "note": ""
+          },
+          "child": {
+            "status": "unavailable",
+            "note": ""
+          },
+          "humanrights": {
+            "status": "verified",
+            "note": ""
+          },
+          "conflict": {
+            "status": "verified",
+            "note": ""
+          },
+          "weapons": {
+            "status": "verified",
+            "note": ""
+          },
+          "bribery": {
+            "status": "verified",
+            "note": ""
+          },
+          "fraud": {
+            "status": "verified",
+            "note": ""
+          },
+          "safety": {
+            "status": "verified",
+            "note": ""
+          },
+          "coi": {
+            "status": "verified",
+            "note": ""
+          },
+          "legal": {
+            "status": "verified",
+            "note": ""
+          }
+        },
+        "residualRisk": "moderate",
+        "notes": "Hypothetical — factory inaccessible; evidence pending.",
+        "correctiveDeadline": "2027-02-28"
+      }
+    ],
+    "selectedSupplier": "sup-beta",
+    "risks": [
+      {
+        "id": "R01",
+        "category": "Human rights",
+        "description": "Serious human rights abuse at a local supplier",
+        "cause": "Weak local labour enforcement; no audit access",
+        "stakeholders": "Supplier workers, beneficiaries",
+        "inhL": 2,
+        "inhI": 5,
+        "controls": "Code of Ethics clause",
+        "mitigation": "Mandatory screening; third-party verification; grievance channel",
+        "resL": 1,
+        "resI": 5,
+        "owner": "Regional procurement mgr",
+        "dueDate": "2027-03-31",
+        "status": "In progress",
+        "notes": ""
+      },
+      {
+        "id": "R02",
+        "category": "Child labour",
+        "description": "Child labour in local textile/EHI production",
+        "cause": "Informal subcontracting",
+        "stakeholders": "Children, supplier workers",
+        "inhL": 3,
+        "inhI": 5,
+        "controls": "Supplier declaration",
+        "mitigation": "Age verification; unannounced third-party checks; remediation protocol",
+        "resL": 2,
+        "resI": 5,
+        "owner": "Quality & compliance officer",
+        "dueDate": "2027-02-28",
+        "status": "In progress",
+        "notes": ""
+      },
+      {
+        "id": "R03",
+        "category": "Forced labour",
+        "description": "Bonded or forced labour via recruitment fees",
+        "cause": "Migrant labour, agents",
+        "stakeholders": "Supplier workers",
+        "inhL": 2,
+        "inhI": 5,
+        "controls": "None locally",
+        "mitigation": "Worker interviews; fee repayment requirement",
+        "resL": 1,
+        "resI": 5,
+        "owner": "Quality & compliance officer",
+        "dueDate": "2027-04-30",
+        "status": "Open",
+        "notes": ""
+      },
+      {
+        "id": "R04",
+        "category": "Labour & OSH",
+        "description": "Unsafe working conditions (machinery, ergonomics)",
+        "cause": "Low investment in OSH",
+        "stakeholders": "Supplier workers",
+        "inhL": 4,
+        "inhI": 4,
+        "controls": "ILO checkpoints in standards",
+        "mitigation": "Corrective action plan + training",
+        "resL": 2,
+        "resI": 3,
+        "owner": "Supplier development lead",
+        "dueDate": "2027-01-31",
+        "status": "In progress",
+        "notes": ""
+      },
+      {
+        "id": "R05",
+        "category": "Corruption",
+        "description": "Bribery in local tenders",
+        "cause": "Cash-based markets; weak oversight",
+        "stakeholders": "Donors, ICRC",
+        "inhL": 3,
+        "inhI": 4,
+        "controls": "Three-quote rule",
+        "mitigation": "Segregation of duties; whistle-blowing; rotation",
+        "resL": 2,
+        "resI": 4,
+        "owner": "Delegation logistics coordinator",
+        "dueDate": "2026-12-31",
+        "status": "In progress",
+        "notes": ""
+      },
+      {
+        "id": "R06",
+        "category": "Conflict of interest",
+        "description": "Undisclosed relationship between staff and bidder",
+        "cause": "Small local supplier networks",
+        "stakeholders": "ICRC, competing suppliers",
+        "inhL": 3,
+        "inhI": 4,
+        "controls": "Code of Ethics",
+        "mitigation": "Annual COI declarations; independent approval",
+        "resL": 2,
+        "resI": 3,
+        "owner": "Ethics officer",
+        "dueDate": "2026-12-15",
+        "status": "Open",
+        "notes": ""
+      },
+      {
+        "id": "R07",
+        "category": "Environment",
+        "description": "Pollution / waste at supplier site",
+        "cause": "No EMS",
+        "stakeholders": "Local communities",
+        "inhL": 3,
+        "inhI": 3,
+        "controls": "Environmental articles in general conditions",
+        "mitigation": "Environmental improvement plan; ISO 14001 roadmap",
+        "resL": 2,
+        "resI": 3,
+        "owner": "Supplier development lead",
+        "dueDate": "2027-06-30",
+        "status": "Open",
+        "notes": ""
+      },
+      {
+        "id": "R08",
+        "category": "Neutrality",
+        "description": "Supplier linked to a party to the conflict",
+        "cause": "Ownership opacity",
+        "stakeholders": "Beneficiaries, ICRC access",
+        "inhL": 2,
+        "inhI": 5,
+        "controls": "Neutrality requirement",
+        "mitigation": "Ownership checks; delegation context analysis; exclusion",
+        "resL": 1,
+        "resI": 5,
+        "owner": "Head of delegation",
+        "dueDate": "2026-12-31",
+        "status": "In progress",
+        "notes": ""
+      },
+      {
+        "id": "R09",
+        "category": "Traceability",
+        "description": "Untraceable goods bought via traders",
+        "cause": "Trader dependence",
+        "stakeholders": "Beneficiaries, donors",
+        "inhL": 4,
+        "inhI": 4,
+        "controls": "Frame agreements globally",
+        "mitigation": "Manufacturer disclosure; certificates of origin",
+        "resL": 3,
+        "resI": 3,
+        "owner": "Regional procurement mgr",
+        "dueDate": "2027-03-31",
+        "status": "In progress",
+        "notes": ""
+      },
+      {
+        "id": "R10",
+        "category": "Quality",
+        "description": "Substandard items fail prematurely",
+        "cause": "No sample testing locally",
+        "stakeholders": "Beneficiaries",
+        "inhL": 3,
+        "inhI": 4,
+        "controls": "ICRC specifications",
+        "mitigation": "AQL inspection; lab tests; shared catalogue specs",
+        "resL": 2,
+        "resI": 3,
+        "owner": "Quality & compliance officer",
+        "dueDate": "2027-01-31",
+        "status": "In progress",
+        "notes": ""
+      },
+      {
+        "id": "R11",
+        "category": "Market",
+        "description": "Local buying causes shortages for non-beneficiaries",
+        "cause": "Large emergency orders",
+        "stakeholders": "Local communities",
+        "inhL": 3,
+        "inhI": 4,
+        "controls": "Geneva authorisation for local EHI buying",
+        "mitigation": "Market assessment; volume caps; staggering",
+        "resL": 2,
+        "resI": 3,
+        "owner": "EcoSec coordinator",
+        "dueDate": "2027-02-28",
+        "status": "Open",
+        "notes": ""
+      },
+      {
+        "id": "R12",
+        "category": "Market",
+        "description": "Price inflation from local procurement/CTP",
+        "cause": "Demand shock",
+        "stakeholders": "Beneficiaries, communities",
+        "inhL": 3,
+        "inhI": 3,
+        "controls": "Price monitoring (ad hoc)",
+        "mitigation": "Weekly price monitoring; transfer value review",
+        "resL": 2,
+        "resI": 3,
+        "owner": "EcoSec coordinator",
+        "dueDate": "2027-02-28",
+        "status": "Open",
+        "notes": ""
+      },
+      {
+        "id": "R13",
+        "category": "Supply",
+        "description": "Supplier capacity insufficient for surges",
+        "cause": "Limited reserved stock",
+        "stakeholders": "Beneficiaries",
+        "inhL": 4,
+        "inhI": 4,
+        "controls": "Reserved stock (1 FCL) in frame agreements",
+        "mitigation": "Pre-qualified local pools; larger reserved stock",
+        "resL": 3,
+        "resI": 3,
+        "owner": "Regional procurement mgr",
+        "dueDate": "2027-05-31",
+        "status": "Open",
+        "notes": ""
+      },
+      {
+        "id": "R14",
+        "category": "Logistics",
+        "description": "Transport/customs disruption",
+        "cause": "Insecurity; import restrictions",
+        "stakeholders": "Beneficiaries",
+        "inhL": 4,
+        "inhI": 4,
+        "controls": "Regional hubs",
+        "mitigation": "Multi-route plans; local alternatives",
+        "resL": 3,
+        "resI": 3,
+        "owner": "Delegation logistics coordinator",
+        "dueDate": "2027-03-31",
+        "status": "Open",
+        "notes": ""
+      },
+      {
+        "id": "R15",
+        "category": "Audit access",
+        "description": "Factories cannot be visited (security)",
+        "cause": "Conflict zones",
+        "stakeholders": "ICRC",
+        "inhL": 4,
+        "inhI": 3,
+        "controls": "None",
+        "mitigation": "Remote audits; third-party; shared humanitarian audit records",
+        "resL": 3,
+        "resI": 2,
+        "owner": "Quality & compliance officer",
+        "dueDate": "2026-11-30",
+        "status": "In progress",
+        "notes": ""
+      },
+      {
+        "id": "R16",
+        "category": "Cash transfer",
+        "description": "CTP removes control of origin/quality",
+        "cause": "Beneficiaries buy freely",
+        "stakeholders": "Beneficiaries, workers upstream",
+        "inhL": 4,
+        "inhI": 3,
+        "controls": "Market assessment",
+        "mitigation": "Merchant screening for vouchers; post-distribution monitoring",
+        "resL": 3,
+        "resI": 2,
+        "owner": "EcoSec coordinator",
+        "dueDate": "2027-04-30",
+        "status": "Open",
+        "notes": ""
+      },
+      {
+        "id": "R17",
+        "category": "Reputation",
+        "description": "Media exposure of unethical supplier",
+        "cause": "Any of the above",
+        "stakeholders": "Donors, ICRC",
+        "inhL": 2,
+        "inhI": 5,
+        "controls": "Whistle-blowing mechanism",
+        "mitigation": "Rapid response protocol; transparency reporting",
+        "resL": 2,
+        "resI": 4,
+        "owner": "Head of procurement (Geneva)",
+        "dueDate": "2027-06-30",
+        "status": "Open",
+        "notes": ""
+      },
+      {
+        "id": "R18",
+        "category": "Data privacy",
+        "description": "Beneficiary data leakage via payment partners",
+        "cause": "Mobile money platforms",
+        "stakeholders": "Beneficiaries",
+        "inhL": 3,
+        "inhI": 4,
+        "controls": "Data protection rules",
+        "mitigation": "Partner due diligence; data-minimisation clauses",
+        "resL": 2,
+        "resI": 3,
+        "owner": "Data protection officer",
+        "dueDate": "2027-03-31",
+        "status": "Open",
+        "notes": ""
+      }
+    ],
+    "decision": {
+      "type": "emergency",
+      "cashModality": "direct",
+      "amount": 35000,
+      "level": "delegation",
+      "isEHI": true,
+      "criticality": "high",
+      "severity": "severe",
+      "requiredDays": 7,
+      "stock": "partial",
+      "globalStock": false,
+      "globalLeadDays": 21,
+      "localAvailable": true,
+      "supplierGrade": "B",
+      "screening": "cleared",
+      "residualRisk": "moderate",
+      "customs": true,
+      "transport": true,
+      "market": "functional",
+      "audit": "remote",
+      "inflation": 6,
+      "qualityVerified": true,
+      "quotes": 2,
+      "coi": "none"
+    },
+    "routes": [
+      {
+        "id": "global",
+        "name": "Global frame agreement",
+        "unitCost": 2.86,
+        "transport": 0.9,
+        "leadDays": 21,
+        "scores": {
+          "cost": 4,
+          "lead": 2,
+          "qa": 5,
+          "trace": 5,
+          "market": 5,
+          "avail": 3,
+          "ethics": 5,
+          "resp": 2
+        }
+      },
+      {
+        "id": "regional",
+        "name": "Regional hub stock",
+        "unitCost": 2.86,
+        "transport": 0.45,
+        "leadDays": 7,
+        "scores": {
+          "cost": 4,
+          "lead": 4,
+          "qa": 5,
+          "trace": 5,
+          "market": 5,
+          "avail": 2,
+          "ethics": 5,
+          "resp": 4
+        }
+      },
+      {
+        "id": "local-a",
+        "name": "Local Grade A/B supplier",
+        "unitCost": 3.2,
+        "transport": 0.1,
+        "leadDays": 3,
+        "scores": {
+          "cost": 3,
+          "lead": 5,
+          "qa": 3,
+          "trace": 3,
+          "market": 3,
+          "avail": 4,
+          "ethics": 4,
+          "resp": 5
+        }
+      },
+      {
+        "id": "trader",
+        "name": "Local trader (unassessed)",
+        "unitCost": 2.6,
+        "transport": 0.1,
+        "leadDays": 2,
+        "scores": {
+          "cost": 4,
+          "lead": 5,
+          "qa": 2,
+          "trace": 1,
+          "market": 2,
+          "avail": 4,
+          "ethics": 1,
+          "resp": 5
+        }
+      }
+    ],
+    "routeWeights": {
+      "cost": 15,
+      "lead": 15,
+      "qa": 15,
+      "trace": 10,
+      "market": 10,
+      "avail": 10,
+      "ethics": 15,
+      "resp": 10
+    },
+    "kpi": {
+      "mode": "manual",
+      "manual": {
+        "k1": {
+          "num": 18,
+          "den": 24
+        },
+        "k2": {
+          "num": 432,
+          "den": 450
+        },
+        "k3": {
+          "num": 11,
+          "den": 14
+        },
+        "k4": {
+          "num": 23,
+          "den": 30
+        },
+        "k5": {
+          "num": 6.1,
+          "den": 8.4
+        },
+        "k6": {
+          "num": 57,
+          "den": 60
+        },
+        "k7": {
+          "num": 58,
+          "den": 60
+        }
+      },
+      "targets": {
+        "k1": 95,
+        "k2": 95,
+        "k3": 95,
+        "k4": 90,
+        "k5": 90,
+        "k6": 100,
+        "k7": 95
+      },
+      "seed": 7,
+      "imported": null,
+      "linkK1": false,
+      "linkK4": false
+    },
+    "scenario": {
+      "selected": "s1",
+      "overrides": {}
+    },
+    "roadmap": {
+      "startDate": "2027-01-01",
+      "tasks": [
+        {
+          "id": "t1",
+          "phase": "Design",
+          "name": "Establish governance (steering committee, RACI, policy owner)",
+          "startMonth": 1,
+          "duration": 1,
+          "owner": "Head of procurement (Geneva)",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": []
+        },
+        {
+          "id": "t2",
+          "phase": "Design",
+          "name": "Define REPF standards, prohibitions & A/B/C thresholds",
+          "startMonth": 1,
+          "duration": 2,
+          "owner": "Ethics & compliance",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": []
+        },
+        {
+          "id": "t3",
+          "phase": "Design",
+          "name": "Map existing local suppliers & spend by delegation",
+          "startMonth": 1,
+          "duration": 2,
+          "owner": "Regional procurement teams",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": []
+        },
+        {
+          "id": "t4",
+          "phase": "Design",
+          "name": "Risk identification & initial risk register",
+          "startMonth": 3,
+          "duration": 1,
+          "owner": "Quality & compliance officer",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "Medium",
+          "dependsOn": [
+            "t3"
+          ]
+        },
+        {
+          "id": "t5",
+          "phase": "Design",
+          "name": "Develop screening tools, checklists & emergency fast-track",
+          "startMonth": 2,
+          "duration": 2,
+          "owner": "Regional procurement teams",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": [
+            "t1"
+          ]
+        },
+        {
+          "id": "t6",
+          "phase": "Design",
+          "name": "Approval, exception & escalation procedures",
+          "startMonth": 3,
+          "duration": 1,
+          "owner": "Head of procurement (Geneva)",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": [
+            "t2"
+          ]
+        },
+        {
+          "id": "t7",
+          "phase": "Pilot",
+          "name": "Supplier communication: code of conduct & onboarding pack",
+          "startMonth": 4,
+          "duration": 1,
+          "owner": "Regional procurement teams",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "Medium",
+          "dependsOn": [
+            "t5"
+          ]
+        },
+        {
+          "id": "t8",
+          "phase": "Pilot",
+          "name": "Train local purchasers (pilot delegations)",
+          "startMonth": 4,
+          "duration": 2,
+          "owner": "Training centre / LOG",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": [
+            "t5"
+          ]
+        },
+        {
+          "id": "t9",
+          "phase": "Pilot",
+          "name": "Pilot assessments in 2–3 delegations",
+          "startMonth": 4,
+          "duration": 3,
+          "owner": "Delegation logistics coordinators",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": [
+            "t5"
+          ]
+        },
+        {
+          "id": "t10",
+          "phase": "Pilot",
+          "name": "Test routine & emergency procedures (simulation)",
+          "startMonth": 5,
+          "duration": 1,
+          "owner": "Emergency logistics coordinator",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "Medium",
+          "dependsOn": [
+            "t6"
+          ]
+        },
+        {
+          "id": "t11",
+          "phase": "Pilot",
+          "name": "Corrective action plans for pilot suppliers",
+          "startMonth": 5,
+          "duration": 2,
+          "owner": "Supplier development lead",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "Medium",
+          "dependsOn": [
+            "t7"
+          ]
+        },
+        {
+          "id": "t12",
+          "phase": "Expansion",
+          "name": "Roll out to additional delegations",
+          "startMonth": 7,
+          "duration": 3,
+          "owner": "Regional procurement teams",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": [
+            "t9"
+          ]
+        },
+        {
+          "id": "t13",
+          "phase": "Expansion",
+          "name": "Risk-based audit programme (incl. remote & third-party)",
+          "startMonth": 7,
+          "duration": 3,
+          "owner": "Quality & compliance officer",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": [
+            "t9"
+          ]
+        },
+        {
+          "id": "t14",
+          "phase": "Expansion",
+          "name": "Centralised supplier information database",
+          "startMonth": 7,
+          "duration": 2,
+          "owner": "Information systems",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "Medium",
+          "dependsOn": [
+            "t3"
+          ]
+        },
+        {
+          "id": "t15",
+          "phase": "Expansion",
+          "name": "KPI monitoring dashboard live",
+          "startMonth": 9,
+          "duration": 1,
+          "owner": "Head of procurement (Geneva)",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "Medium",
+          "dependsOn": [
+            "t14"
+          ]
+        },
+        {
+          "id": "t16",
+          "phase": "Expansion",
+          "name": "Strengthen cash transfer controls (merchant screening, price monitoring)",
+          "startMonth": 7,
+          "duration": 3,
+          "owner": "EcoSec unit",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": [
+            "t6"
+          ]
+        },
+        {
+          "id": "t17",
+          "phase": "Expansion",
+          "name": "Supplier development & shared audits with peer agencies",
+          "startMonth": 8,
+          "duration": 2,
+          "owner": "Supplier development lead",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "Medium",
+          "dependsOn": [
+            "t11"
+          ]
+        },
+        {
+          "id": "t18",
+          "phase": "Review",
+          "name": "Implementation evaluation & compliance review",
+          "startMonth": 10,
+          "duration": 2,
+          "owner": "Internal audit",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": [
+            "t12"
+          ]
+        },
+        {
+          "id": "t19",
+          "phase": "Review",
+          "name": "Close outstanding corrective actions",
+          "startMonth": 10,
+          "duration": 3,
+          "owner": "Supplier development lead",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "Medium",
+          "dependsOn": [
+            "t11"
+          ]
+        },
+        {
+          "id": "t20",
+          "phase": "Review",
+          "name": "Policy review & refine screening/risk models",
+          "startMonth": 12,
+          "duration": 1,
+          "owner": "Ethics & compliance",
+          "progress": 0,
+          "status": "Not started",
+          "priority": "High",
+          "dependsOn": [
+            "t18"
+          ]
+        }
+      ]
+    },
+    "correctiveActions": [
+      {
+        "id": "CA1",
+        "supplier": "Supplier Beta (illustrative)",
+        "issue": "Excessive overtime (labour practices rated 3)",
+        "severity": "Major",
+        "action": "Introduce working-hours controls; voluntary overtime policy",
+        "owner": "Supplier development lead",
+        "dueDate": "2027-01-31",
+        "progress": 40,
+        "evidence": "",
+        "verified": false,
+        "closedDate": ""
+      },
+      {
+        "id": "CA2",
+        "supplier": "Supplier Beta (illustrative)",
+        "issue": "No environmental management system",
+        "severity": "Minor",
+        "action": "Environmental improvement plan; wastewater permit",
+        "owner": "Supplier development lead",
+        "dueDate": "2027-03-31",
+        "progress": 100,
+        "evidence": "",
+        "verified": false,
+        "closedDate": ""
+      },
+      {
+        "id": "CA3",
+        "supplier": "Supplier Delta (illustrative)",
+        "issue": "Missing labour & environment evidence",
+        "severity": "Major",
+        "action": "Third-party verification visit",
+        "owner": "Quality & compliance officer",
+        "dueDate": "2026-11-15",
+        "progress": 20,
+        "evidence": "",
+        "verified": false,
+        "closedDate": ""
+      },
+      {
+        "id": "CA4",
+        "supplier": "Supplier Alpha (illustrative)",
+        "issue": "Fire exit signage",
+        "severity": "Minor",
+        "action": "Install signage; staff drill",
+        "owner": "Supplier development lead",
+        "dueDate": "2026-10-31",
+        "progress": 100,
+        "evidence": "Photos + drill log reviewed (hypothetical)",
+        "verified": true,
+        "closedDate": "2026-10-20"
+      }
+    ],
+    "tab": "overview"
+  }
+}

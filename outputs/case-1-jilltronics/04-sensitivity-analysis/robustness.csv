@@ -1,0 +1,6 @@
+criterion,original_weight_pct,current_top_qualified,decision_changes_below_pct,new_leader_below,decision_changes_above_pct,new_leader_above,min_change_points
+Delivery,30,Roberts,12.499999999999908,S&G,none,,17.500000000000092
+Quality,30,Roberts,12.499999999999908,S&G,none,,17.500000000000092
+Terms,10,Roberts,none,,18.181818181818223,S&G,8.181818181818223
+Support,10,Roberts,none,,14.285714285714269,S&G,4.285714285714268
+Price,20,Roberts,none,,78.94736842105263,Builtright,58.94736842105264

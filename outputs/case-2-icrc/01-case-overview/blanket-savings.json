@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "oldPrice": 4.65,
+    "newPrice": 2.86,
+    "volume": 500000
+  },
+  "unitSaving": 1.7900000000000005,
+  "pctReduction": 0.38494623655913984,
+  "annualSaving": 895000.0000000002,
+  "oldSpend": 2325000,
+  "newSpend": 1430000,
+  "source": "ICRC case p. 3 (derived)"
+}
